@@ -1,0 +1,240 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 00:00+0000\n"
+"PO-Revision-Date: 2026-12-07 15:30+0200\n"
+"Last-Translator: Matti Lassila <matti.lassila@gmail.com>\n"
+"Language-Team: \n"
+"Language: fi_FI\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.9\n"
+
+#: data/scripts/upgrade.php:20 Module.php:64
+#, php-format
+msgid "The module %1$s should be upgraded to version %2$s or later."
+msgstr "Moduuli %1$s on päivitettävä versioon %2$s tai uudempaan."
+
+#: data/scripts/upgrade.php:24
+msgid "Missing requirement. Unable to upgrade."
+msgstr "Vaatimus ei täyty. Päivitystä ei voida suorittaa."
+
+#: view/bot-challenge/index/index.phtml:26
+msgid "Verifying your browser"
+msgstr "Selainta tarkistetaan"
+
+#: view/bot-challenge/index/index.phtml:152
+msgid "JavaScript required"
+msgstr "JavaScript vaaditaan"
+
+#: view/bot-challenge/index/index.phtml:153
+msgid "Please enable JavaScript in your browser to access this site."
+msgstr "Ota JavaScript käyttöön selaimessasi, jotta pääset sivustolle."
+
+#: view/bot-challenge/index/index.phtml:158
+msgid "Verifying your browser…"
+msgstr "Selainta tarkistetaan…"
+
+#: view/bot-challenge/index/index.phtml:161
+msgid "I am not a robot"
+msgstr "En ole robotti"
+
+#: view/bot-challenge/index/index.phtml:163
+msgid "Access the site"
+msgstr "Siirry sivustolle"
+
+#: view/bot-challenge/index/index.phtml:165
+msgid "Please wait a few seconds."
+msgstr "Odota muutama sekunti."
+
+#: view/bot-challenge/index/index.phtml:165
+msgid "This is an automatic process. Please wait."
+msgstr "Tämä on automaattinen prosessi. Odota hetki."
+
+#: view/bot-challenge/index/index.phtml:169
+#, php-format
+msgid "Powered by %s"
+msgstr "Toteutettu %s-ohjelmistolla"
+
+#: view/bot-challenge/index/index.phtml:202
+msgid "Automated browser detected. Access denied."
+msgstr "Automaattiselain havaittu. Pääsy estetty."
+
+#: view/bot-challenge/index/index.phtml:220
+msgid "Verified. Redirecting…"
+msgstr "Tarkistus onnistui. Siirrytään sivustolle…"
+
+#: view/bot-challenge/index/index.phtml:225
+msgid "Verification failed. Reload the page to try again."
+msgstr "Tarkistus epäonnistui. Lataa sivu uudelleen ja yritä uudelleen."
+
+#: view/bot-challenge/index/index.phtml:233
+msgid "Check the box to access the site."
+msgstr "Valitse valintaruutu päästäksesi sivustolle."
+
+#: view/bot-challenge/index/index.phtml:234
+msgid "Click the button to access the site."
+msgstr "Klikkaa painiketta päästäksesi sivustolle."
+
+#: data/scripts/upgrade.php:52
+#, php-format
+msgid "The lifetime of the challenge cookie was changed from %1$s to %2$s days, because the cookie is now renewed automatically as long as the visitor is active. The previous value (%1$s days) can be set again in the config of the module."
+msgstr "Tarkistusevästeen voimassaoloaika muutettiin %1$s päivästä %2$s päivään, koska eväste uusitaan nyt automaattisesti niin kauan kuin kävijä on aktiivinen. Aiempi arvo (%1$s päivää) voidaan palauttaa moduulin asetuksissa."
+
+#: data/scripts/upgrade.php:59
+msgid "The existing challenge cookies are invalid: each visitor will pass the challenge once again. This is wanted, since a cookie obtained before this version was usable by any client."
+msgstr "Aiemmat tarkistusevästeet eivät enää kelpaa: jokaisen kävijän on läpäistävä tarkistus uudelleen. Tämä on tarkoituksellista, sillä ennen tätä versiota saatu eväste oli minkä tahansa asiakasohjelman käytettävissä."
+
+#: data/scripts/upgrade.php:108
+#, php-format
+msgid "The trusted reverse proxies are now managed in the security section of the main settings and apply to all modules, including the ones that grant rights or lock out by ip. Check that each one is a reverse proxy of the server: %s."
+msgstr "Luotettuja käänteisiä välityspalvelimia hallitaan nyt yleisten asetusten tietoturvaosiossa. Asetus koskee kaikkia moduuleja, myös niitä, jotka myöntävät käyttöoikeuksia tai estävät pääsyn IP-osoitteen perusteella. Varmista, että jokainen niistä toimii palvelimen käänteisenä välityspalvelimena: %s."
+
+#: Module.php:121
+#, php-format
+msgid "Updating the ip ranges of the search engines in a background job (%1$sjob #%2$s%3$s, %4$slogs%3$s)."
+msgstr "Hakukoneiden IP-osoitealueita päivitetään taustatehtävänä (%1$stehtävä #%2$s%3$s, %4$slokit%3$s)."
+
+#: src/Job/RefreshBotIps.php:51
+msgid "BotChallenge: the source of {bot} is unreachable or truncated ({url}): the previous ranges are kept."
+msgstr "BotChallenge: botin {bot} tietolähde ei ole tavoitettavissa tai sen sisältö on katkennut ({url}): aiemmat IP-osoitealueet säilytetään."
+
+#: src/Job/RefreshBotIps.php:67
+msgid "BotChallenge: {total} ranges updated for {bot}."
+msgstr "BotChallenge: botin {bot} IP-osoitealueita päivitetty {total} kpl."
+
+#: src/Job/RefreshBotIps.php:83
+msgid "BotChallenge: {total} source(s) refreshed."
+msgstr "BotChallenge: tietolähteitä päivitetty {total} kpl."
+
+#: src/Form/ConfigForm.php:18
+msgid "HMAC salt"
+msgstr "HMAC-suola"
+
+#: src/Form/ConfigForm.php:19
+msgid "Secret salt used to generate challenge tokens. Leave empty to regenerate automatically. Changing this value invalidates all existing cookies."
+msgstr "Salainen suola, jota käytetään tarkistustunnisteiden luomiseen. Jätä kenttä tyhjäksi, jos haluat luoda uuden suolan automaattisesti. Tämän arvon muuttaminen mitätöi kaikki nykyiset tarkistusevästeet."
+
+#: src/Form/ConfigForm.php:29
+msgid "Challenge delay (seconds)"
+msgstr "Tarkistuksen viive (sekuntia)"
+
+#: src/Form/ConfigForm.php:30
+msgid "Number of seconds the visitor must wait before the cookie is set."
+msgstr "Aika sekunteina, jonka kävijän on odotettava ennen evästeen asettamista."
+
+#: src/Form/ConfigForm.php:42
+msgid "Cookie lifetime (days)"
+msgstr "Evästeen voimassaoloaika (päivää)"
+
+#: src/Form/ConfigForm.php:43
+msgid "Number of days the challenge cookie remains valid."
+msgstr "Niiden päivien määrä, joiden ajan tarkistuseväste on voimassa."
+
+#: src/Form/ConfigForm.php:55
+msgid "Bind the cookie to the ip"
+msgstr "Sido eväste IP-osoitteeseen"
+
+#: src/Form/ConfigForm.php:56
+msgid "Add the ip to the signature, so a cookie shared with another machine is refused. Only for a controlled network: an ip changes without the visitor moving (ipv6 rotation, dual stack, private relay, vpn) and is shared by many visitors behind a nat. Toggling it invalidates all cookies."
+msgstr "Lisää IP-osoite allekirjoitukseen, jolloin toiselle laitteelle jaettu eväste hylätään. Käytä vain hallitussa verkossa: IP-osoite voi vaihtua kävijän vaihtamatta sijaintia (IPv6-osoitteiden kierto, kaksoispino, yksityinen välitys, VPN), ja useat NAT-osoitteenmuunnoksen takana olevat kävijät voivat käyttää samaa IP-osoitetta. Asetuksen muuttaminen mitätöi kaikki evästeet."
+
+#: src/Form/ConfigForm.php:66
+msgid "Detect headless browsers"
+msgstr "Tunnista käyttöliittymättömät selaimet"
+
+#: src/Form/ConfigForm.php:67
+msgid "Run additional tests to detect headless browsers (Selenium, PhantomJS, Puppeteer, etc.)."
+msgstr "Suorita lisätestejä käyttöliittymättömien selainten tunnistamiseksi (Selenium, PhantomJS, Puppeteer jne.)."
+
+#: src/Form/ConfigForm.php:77
+msgid "Action of the visitor"
+msgstr "Kävijältä vaadittava toiminto"
+
+#: src/Form/ConfigForm.php:78
+msgid "Require a real action of the visitor once the delay is over. The bots that run the javascript but do not interact with the page are stopped."
+msgstr "Edellytä kävijältä aktiivista toimintoa viiveen päätyttyä. Tämä estää botit, jotka suorittavat JavaScript-koodin mutta eivät ole vuorovaikutuksessa sivun kanssa."
+
+#: src/Form/ConfigForm.php:80
+msgid "None (automatic redirection)"
+msgstr "Ei mitään (automaattinen uudelleenohjaus)"
+
+#: src/Form/ConfigForm.php:81
+msgid "Checkbox to check"
+msgstr "Valintaruudun valitseminen"
+
+#: src/Form/ConfigForm.php:82
+msgid "Button to click"
+msgstr "Painikkeen napsauttaminen"
+
+#: src/Form/ConfigForm.php:94
+msgid "Exception paths"
+msgstr "Poikkeuspolut"
+
+#: src/Form/ConfigForm.php:95
+msgid "Url path prefixes to exclude from the challenge, one per line. A leading star matches the end of any path, and a star inside matches any characters. Examples: /api, */rss, */sitemap-*.xml"
+msgstr "Tarkistuksesta vapautettavien URL-polkujen etuliitteet, yksi riviä kohden. Alussa oleva asteriski vastaa mitä tahansa polun alkua, jolloin polun loppuosa ratkaisee vastaavuuden. Polun sisällä oleva asteriski vastaa mitä tahansa merkkijonoa. Esimerkkejä: /api, */rss, */sitemap-*.xml"
+
+#: src/Form/ConfigForm.php:106
+msgid "Exempted search engines"
+msgstr "Tarkistuksesta vapautetut hakukoneet"
+
+#: src/Form/ConfigForm.php:107
+msgid "Search engines whose published ip ranges are excluded from the challenge. Without exemption, they receive the javascript challenge, do not solve it, and stop indexing the site. The ranges are bundled with the module and may be updated with the job below."
+msgstr "Hakukoneet, joiden julkaisemat IP-osoitealueet vapautetaan tarkistuksesta. Ilman vapautusta hakukoneet saavat JavaScript-tarkistuksen, jota ne eivät läpäise, ja lopettavat sivuston indeksoinnin. IP-osoitealueet toimitetaan moduulin mukana, ja ne voidaan päivittää alla olevalla tehtävällä."
+
+#: src/Form/ConfigForm.php:118
+msgid "Update the ip ranges now"
+msgstr "Päivitä IP-osoitealueet nyt"
+
+#: src/Form/ConfigForm.php:119
+msgid "Run a job to fetch the ip ranges from the sources of the search engines. A source that is unreachable or truncated is skipped and the bundled ranges are kept."
+msgstr "Suorita tehtävä, joka noutaa IP-osoitealueet hakukoneiden tietolähteistä. Tietolähde ohitetaan, jos se ei ole tavoitettavissa tai sen sisältö on katkennut. Tällöin moduulin mukana toimitetut IP-osoitealueet säilytetään."
+
+#: src/Form/ConfigForm.php:129
+msgid "Exception IPs"
+msgstr "Poikkeuksena sallittavat IP-osoitteet"
+
+#: src/Form/ConfigForm.php:130
+msgid "Ips v4 or v6 or cidr ranges to exclude from the challenge, one per line: the networks of the institution, a partner harvester, a specific bot. They are added to the ranges of the search engines above."
+msgstr "Tarkistuksesta vapautettavat IPv4- tai IPv6-osoitteet tai CIDR-osoitealueet, yksi riviä kohden: organisaation verkot, yhteistyökumppanin tiedonkeruuohjelma tai tietty botti. Nämä lisätään edellä määritettyihin hakukoneiden IP-osoitealueisiin."
+
+#: src/Stdlib/BotIps.php:35
+msgid "Googlebot (Google)"
+msgstr "Googlebot (Google)"
+
+#: src/Stdlib/BotIps.php:40
+msgid "Bingbot (Microsoft)"
+msgstr "Bingbot (Microsoft)"
+
+#: src/Stdlib/BotIps.php:45
+msgid "Applebot (Apple)"
+msgstr "Applebot (Apple)"
+
+#: src/Stdlib/BotIps.php:50
+msgid "DuckDuckBot (DuckDuckGo)"
+msgstr "DuckDuckBot (DuckDuckGo)"
+
+#: src/Stdlib/BotIps.php:57
+msgid "Qwant"
+msgstr "Qwant"
+
+#: src/Stdlib/BotIps.php:61
+msgid "MojeekBot (Mojeek)"
+msgstr "MojeekBot (Mojeek)"
+
+#: src/Stdlib/BotIps.php:65
+msgid "Marginalia"
+msgstr "Marginalia"
+
+#: src/Stdlib/BotIps.php:69
+msgid "Yandex"
+msgstr "Yandex"
